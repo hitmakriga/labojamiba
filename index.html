@@ -29,8 +29,10 @@
             padding: 14px;
         }
         .hero-image img {
-            max-width: 100%;
-            height: auto;
+            width: 100%;
+            aspect-ratio: 4 / 3; /* Nomini uz 1 / 1, ja vēlies kvadrātu */
+            object-fit: contain;
+            background-color: #1f2428;
             border-radius: 6px;
             display: block;
             margin: 0 auto;
@@ -107,8 +109,8 @@
 <div class="container">
     <div class="hero-image">
         <!-- Aizstāj src vērtību ar savu attēla faila nosaukumu vai ceļu -->
-        <img src="1000132553.jpg" alt="Izjaukta masāžas pistole un tās detaļas">
-        <p class="image-caption">Attēls: Izjaukta masāžas pistole (pievieno savu failu tajā pašā mapē vai norādi precīzu ceļu).</p>
+        <img src="1.jpeg" alt="Izjaukta masāžas pistole un tās detaļas">
+        <p class="image-caption">Attēls: Izjaukta masāžas pistole (4:3 rāmis; pievieno savu failu tajā pašā mapē vai norādi precīzu ceļu).</p>
     </div>
 
     <h1>Masāžas pistoles uzbūve un pilnīgas labojamības izvērtējums</h1>
